@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="art/banner.png" alt="Serpentine - Grow. Evolve. Dominate." width="100%" />
-</p>
-
 <h1 align="center">🐍 SERPENTINE</h1>
 
 <p align="center">
